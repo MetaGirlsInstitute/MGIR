@@ -1828,3 +1828,24 @@ img {
     gap: 5px;
   }
 }
+/* Website Developer Credit */
+.developer-credit {
+    margin-top: 18px;
+    padding: 14px 10px;
+    border-top: 1px solid rgba(255,255,255,0.12);
+    text-align: center;
+    color: rgba(255,255,255,0.65);
+    font-size: 12px;
+    letter-spacing: 0.4px;
+}
+
+.developer-credit a {
+    color: #8EFE00;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.developer-credit a:hover {
+    color: #ffffff;
+}
