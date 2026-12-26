@@ -1,0 +1,734 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="Welcome to Meta Girls Institute Rustam, Khyber Pakhtunkhwa. Discover our school and college education, academic programmes, faculty and admissions.">
+
+  <meta name="theme-color" content="#0B1F4B">
+
+  <title>Meta Girls Institute Rustam | Education, Character & Future Skills</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- META HOMEPAGE CARD BACKGROUND DESIGN -->
+  <style>
+    /* Four Meta Approach cards */
+    .home-pillar-card {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      background-size: cover !important;
+      background-position: center !important;
+      color: #fff !important;
+      border: 1px solid rgba(255,255,255,.16);
+      transition: transform .35s ease, box-shadow .35s ease;
+    }
+
+    .home-pillar-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(
+        180deg,
+        rgba(11,31,75,.48) 0%,
+        rgba(11,31,75,.78) 55%,
+        rgba(3,12,32,.94) 100%
+      );
+      transition: background .35s ease;
+    }
+
+    .home-pillar-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 35px rgba(0,0,0,.22);
+    }
+
+    .home-pillar-card:hover::before {
+      background: linear-gradient(
+        180deg,
+        rgba(11,31,75,.30),
+        rgba(11,31,75,.86)
+      );
+    }
+
+    .home-pillar-card .home-pillar-number,
+    .home-pillar-card .home-pillar-icon,
+    .home-pillar-card h3,
+    .home-pillar-card p,
+    .home-pillar-card a {
+      position: relative;
+      z-index: 1;
+      color: #fff !important;
+    }
+
+    .home-pillar-card .home-pillar-number {
+      color: #e8c985 !important;
+    }
+
+    .home-pillar-card .home-pillar-icon {
+      color: #e8c985 !important;
+    }
+
+    .home-pillar-card a {
+      border-color: rgba(232,201,133,.5);
+    }
+
+    /* Individual card photographs */
+    .home-pillar-card:nth-child(1) {
+      background-image: url("https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85");
+    }
+
+    .home-pillar-card:nth-child(2) {
+      background-image: url("https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=900&q=85");
+    }
+
+    .home-pillar-card:nth-child(3) {
+      background-image: url("https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=900&q=85");
+    }
+
+    .home-pillar-card:nth-child(4) {
+      background-image: url("https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=900&q=85");
+    }
+
+    /* Academic learning visual */
+    .home-learning-visual {
+      background-image:
+        linear-gradient(
+          180deg,
+          rgba(11,31,75,.35),
+          rgba(11,31,75,.82)
+        ),
+        url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1200&q=85") !important;
+      background-size: cover !important;
+      background-position: center !important;
+    }
+
+    /* Life at Meta image cards */
+    .home-community-art {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      background-size: cover !important;
+      background-position: center !important;
+      color: #fff !important;
+      transition: background-size .4s ease;
+    }
+
+    .home-community-art::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background: linear-gradient(
+        180deg,
+        rgba(11,31,75,.32),
+        rgba(11,31,75,.88)
+      );
+    }
+
+    .home-community-art span,
+    .home-community-art strong {
+      position: relative;
+      z-index: 1;
+      color: #fff !important;
+    }
+
+    .home-art-one {
+      background-image: url("https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=85") !important;
+    }
+
+    .home-art-two {
+      background-image: url("https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=900&q=85") !important;
+    }
+
+    .home-art-three {
+      background-image: url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85") !important;
+    }
+
+    /* Small-screen readability */
+    @media (max-width: 600px) {
+      .home-pillar-card {
+        background-position: center !important;
+      }
+
+      .home-community-art {
+        background-position: center !important;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>
+        <span class="top-dot"></span>
+        Meta Girls Institute · Rustam
+      </span>
+
+      <div class="top-links">
+        <a href="tel:+923315570648">Call the Institute</a>
+        <a href="pages/contact.html">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+
+      <a class="brand" href="index.html" aria-label="Meta Girls Institute Home">
+        <img src="assets/images/main-logo.png"
+             alt="Meta Girls Institute Rustam Logo"
+             class="brand-logo">
+
+        <div class="brand-copy">
+          <strong>META GIRLS</strong>
+          <small>INSTITUTE · RUSTAM</small>
+        </div>
+      </a>
+
+      <button class="menu-toggle"
+              aria-label="Open navigation"
+              aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="index.html">Home</a>
+        <a href="pages/about.html">About</a>
+        <a href="pages/academics.html">Academics</a>
+        <a href="pages/admissions.html">Admissions</a>
+        <a href="pages/faculty.html">Faculty</a>
+        <a href="pages/gallery.html">Gallery</a>
+        <a href="pages/contact.html">Contact</a>
+
+        <a class="nav-cta" href="pages/admissions.html">
+          Apply for Admission <span>↗</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="home-hero">
+      <div class="container home-hero-content">
+
+        <div class="eyebrow light">
+          <span></span>
+          A PLACE TO LEARN, GROW AND LEAD
+        </div>
+
+        <h1>
+          Educating girls.<br>
+          <em>Inspiring futures.</em>
+        </h1>
+
+        <p class="home-hero-lead">
+          A supportive educational community where academic
+          learning, personal development and strong values come
+          together to help every student move forward with confidence.
+        </p>
+
+        <div class="home-hero-actions">
+          <a class="btn btn-gold" href="pages/admissions.html">
+            Explore Admissions <span>↗</span>
+          </a>
+
+          <a class="text-link light-link" href="pages/about.html">
+            Discover our institute <span>→</span>
+          </a>
+        </div>
+
+        <div class="home-hero-note">
+          Academic learning · Character · Future readiness
+        </div>
+
+      </div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="home-intro section-pad">
+      <div class="container home-intro-grid">
+
+        <div>
+          <div class="eyebrow">
+            <span></span>
+            WELCOME TO META
+          </div>
+
+          <h2 class="section-title">
+            A strong foundation<br>
+            for a <em>brighter tomorrow.</em>
+          </h2>
+        </div>
+
+        <div class="home-intro-copy">
+          <p class="home-large-copy">
+            Education is more than lessons and examinations.
+            It is an opportunity to discover abilities,
+            develop independent thinking and build a meaningful future.
+          </p>
+
+          <p>
+            At Meta Girls Institute Rustam, we aim to provide
+            an encouraging environment where students can
+            strengthen their knowledge, develop discipline
+            and work towards their educational goals.
+          </p>
+
+          <a class="under-link" href="pages/about.html">
+            More about Meta <span>→</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- HIGHLIGHTS -->
+    <section class="home-highlights">
+      <div class="container home-highlight-grid">
+
+        <div class="home-highlight">
+          <div class="home-highlight-icon">✦</div>
+          <div>
+            <strong>School Education</strong>
+            <small>Foundational academic learning</small>
+          </div>
+        </div>
+
+        <div class="home-highlight">
+          <div class="home-highlight-icon">◇</div>
+          <div>
+            <strong>College Education</strong>
+            <small>Learning for the next stage</small>
+          </div>
+        </div>
+
+        <div class="home-highlight">
+          <div class="home-highlight-icon">◎</div>
+          <div>
+            <strong>Student Development</strong>
+            <small>Knowledge, values and confidence</small>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- INSTITUTE PILLARS -->
+    <section class="home-pillars section-pad">
+      <div class="container">
+
+        <div class="home-section-heading">
+          <div>
+            <div class="eyebrow light">
+              <span></span>
+              THE META APPROACH
+            </div>
+
+            <h2 class="section-title">
+              Learning that goes<br>
+              <em>beyond the classroom.</em>
+            </h2>
+          </div>
+
+          <p class="home-section-side">
+            Education should prepare students not only for
+            examinations, but also for thoughtful decisions,
+            responsible citizenship and the opportunities ahead.
+          </p>
+        </div>
+
+        <div class="home-pillar-grid">
+
+          <article class="home-pillar-card">
+            <div class="home-pillar-number">01 / LEARNING</div>
+            <div class="home-pillar-icon">✦</div>
+            <h3>Academic Excellence</h3>
+            <p>
+              Focused teaching, consistent practice and
+              a culture that values knowledge and achievement.
+            </p>
+            <a href="pages/academics.html">Explore academics ↗</a>
+          </article>
+
+          <article class="home-pillar-card">
+            <div class="home-pillar-number">02 / DEVELOPMENT</div>
+            <div class="home-pillar-icon">⌘</div>
+            <h3>Future Skills</h3>
+            <p>
+              Building digital awareness, communication,
+              creativity and confidence for a changing world.
+            </p>
+            <a href="pages/academics.html">Discover learning ↗</a>
+          </article>
+
+          <article class="home-pillar-card">
+            <div class="home-pillar-number">03 / CHARACTER</div>
+            <div class="home-pillar-icon">◇</div>
+            <h3>Character &amp; Values</h3>
+            <p>
+              Encouraging respect, responsibility, discipline
+              and kindness in everyday educational life.
+            </p>
+            <a href="pages/about.html">Explore our values ↗</a>
+          </article>
+
+          <article class="home-pillar-card">
+            <div class="home-pillar-number">04 / PARTNERSHIP</div>
+            <div class="home-pillar-icon">◎</div>
+            <h3>Parent Partnership</h3>
+            <p>
+              Working with families through communication,
+              guidance and shared commitment to progress.
+            </p>
+            <a href="pages/contact.html">Connect with us ↗</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ACADEMIC JOURNEY -->
+    <section class="home-academics section-pad">
+      <div class="container home-academics-grid">
+
+        <div>
+          <div class="home-learning-visual">
+            <div class="home-visual-top">
+              META / THE LEARNING JOURNEY
+            </div>
+
+            <div class="home-visual-quote">
+              “The future belongs to those who prepare for it today.”
+            </div>
+
+            <div class="home-visual-bottom">
+              <span>KNOWLEDGE</span>
+              <span>CONFIDENCE</span>
+              <span>GROWTH</span>
+            </div>
+          </div>
+
+          <div class="home-visual-caption">
+            A learning environment built around potential.
+          </div>
+        </div>
+
+        <div class="home-academics-copy">
+          <div class="eyebrow">
+            <span></span>
+            THE ACADEMIC JOURNEY
+          </div>
+
+          <h2 class="section-title">
+            Every stage is<br>
+            a step <em>forward.</em>
+          </h2>
+
+          <p>
+            Our school and college sections support students
+            as they strengthen their knowledge, develop
+            effective study habits and prepare for future
+            educational opportunities.
+          </p>
+
+          <div class="home-program-list">
+
+            <a href="pages/academics.html">
+              <span class="home-program-index">01</span>
+              <span>
+                <strong>School Education</strong>
+                <small>Foundational learning and academic development</small>
+              </span>
+              <b>↗</b>
+            </a>
+
+            <a href="pages/academics.html">
+              <span class="home-program-index">02</span>
+              <span>
+                <strong>College Education</strong>
+                <small>Focused preparation for higher education</small>
+              </span>
+              <b>↗</b>
+            </a>
+
+            <a href="pages/academics.html">
+              <span class="home-program-index">03</span>
+              <span>
+                <strong>Skills &amp; Enrichment</strong>
+                <small>Learning and development beyond textbooks</small>
+              </span>
+              <b>↗</b>
+            </a>
+
+          </div>
+
+          <a class="btn btn-dark" href="pages/academics.html">
+            View Academic Programmes <span>↗</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- LEADERSHIP -->
+    <section class="home-leadership section-pad">
+      <div class="container">
+
+        <div class="home-leadership-heading">
+          <div class="eyebrow">
+            <span></span>
+            PEOPLE BEHIND META
+          </div>
+
+          <h2>Leadership with <em>purpose.</em></h2>
+
+          <p>
+            Our academic community brings together
+            institutional leadership and dedicated educators
+            to support students' learning and development.
+          </p>
+        </div>
+
+        <div class="home-leadership-grid">
+
+          <article class="home-leader-card">
+            <div class="home-leader-avatar">SS</div>
+            <h3>Mr. Shaheen Shah</h3>
+            <span>Owner &amp; Physics Teacher</span>
+          </article>
+
+          <article class="home-leader-card">
+            <div class="home-leader-avatar">YK</div>
+            <h3>Miss Yumna Khan</h3>
+            <span>Head of College</span>
+          </article>
+
+          <article class="home-leader-card">
+            <div class="home-leader-avatar">MI</div>
+            <h3>Miss Iftinaz</h3>
+            <span>Head of School</span>
+          </article>
+
+        </div>
+
+        <div class="home-leadership-link">
+          <a class="under-link" href="pages/faculty.html">
+            Meet our complete faculty <span>→</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ADMISSION CTA -->
+    <section class="admission-band home-admission">
+      <div class="container admission-inner">
+
+        <div>
+          <div class="eyebrow light">
+            <span></span>
+            YOUR NEXT CHAPTER STARTS HERE
+          </div>
+
+          <h2>
+            Ready to take the<br>
+            <em>next step?</em>
+          </h2>
+
+          <p>
+            Speak with our team to learn about admissions,
+            classes and the application process.
+          </p>
+        </div>
+
+        <a class="btn btn-gold" href="pages/admissions.html">
+          Start an Admission Inquiry <span>↗</span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- LIFE AT META -->
+    <section class="home-community section-pad">
+      <div class="container">
+
+        <div class="home-community-heading">
+          <div>
+            <div class="eyebrow">
+              <span></span>
+              LIFE AT META
+            </div>
+
+            <h2 class="section-title">
+              A community of<br>
+              <em>learning and growth.</em>
+            </h2>
+          </div>
+
+          <a class="under-link" href="pages/gallery.html">
+            Explore institute life <span>→</span>
+          </a>
+        </div>
+
+        <div class="home-community-grid">
+
+          <article class="home-community-card">
+            <div class="home-community-art home-art-one">
+              <span>01 / LEARNING</span>
+              <strong>Curiosity<br>creates<br>possibility.</strong>
+            </div>
+
+            <div class="home-community-content">
+              <small>ACADEMIC CULTURE</small>
+              <h3>Encouraging students to think, question and grow</h3>
+              <p>
+                Discover the educational values that shape
+                the learning experience at Meta.
+              </p>
+            </div>
+          </article>
+
+          <article class="home-community-card">
+            <div class="home-community-art home-art-two">
+              <span>02 / COMMUNITY</span>
+              <strong>Together,<br>we move<br>forward.</strong>
+            </div>
+
+            <div class="home-community-content">
+              <small>PARENT PARTNERSHIP</small>
+              <h3>Stronger outcomes through shared commitment</h3>
+              <p>
+                Families and educators working together
+                to support student progress.
+              </p>
+            </div>
+          </article>
+
+          <article class="home-community-card">
+            <div class="home-community-art home-art-three">
+              <span>03 / FUTURE</span>
+              <strong>Skills for<br>the world<br>ahead.</strong>
+            </div>
+
+            <div class="home-community-content">
+              <small>FUTURE READINESS</small>
+              <h3>Helping students prepare for tomorrow</h3>
+              <p>
+                Knowledge, confidence and practical learning
+                can open new opportunities.
+              </p>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="home-leadership-link">
+          <a class="btn btn-dark" href="pages/gallery.html">
+            Visit Our Gallery <span>↗</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT STRIP -->
+    <section class="home-contact">
+      <div class="container home-contact-inner">
+
+        <div>
+          <div class="eyebrow light">
+            <span></span>
+            HAVE A QUESTION?
+          </div>
+
+          <h2>We would be happy to hear from you.</h2>
+        </div>
+
+        <a class="btn btn-outline-light" href="pages/contact.html">
+          Contact Meta <span>↗</span>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-main">
+
+      <div class="footer-brand">
+        <a class="brand brand-light" href="index.html">
+          <img src="assets/images/main-logo.png"
+               alt="Meta Girls Institute Rustam Logo"
+               class="brand-logo">
+
+          <div class="brand-copy">
+            <strong>META GIRLS</strong>
+            <small>INSTITUTE · RUSTAM</small>
+          </div>
+        </a>
+
+        <p>
+          Empowering students through knowledge,
+          character and confidence.
+        </p>
+      </div>
+
+      <div>
+        <h4>Explore</h4>
+        <a href="pages/about.html">About us</a>
+        <a href="pages/academics.html">Academics</a>
+        <a href="pages/faculty.html">Faculty</a>
+        <a href="pages/gallery.html">Gallery</a>
+      </div>
+
+      <div>
+        <h4>Admissions</h4>
+        <a href="pages/admissions.html">How to apply</a>
+        <a href="pages/contact.html">Contact office</a>
+      </div>
+
+      <div>
+        <h4>Get in touch</h4>
+        <p>Rustam, Khyber Pakhtunkhwa, Pakistan</p>
+        <a href="tel:+923315570648">+92 331 557 0648</a>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <span>
+        © <span id="year"></span>
+        Meta Girls Institute Rustam. All rights reserved.
+      </span>
+
+      <span>Learn with purpose. Lead with confidence.</span>
+    </div>
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/forms.js"></script>
+
+</body>
+</html>
