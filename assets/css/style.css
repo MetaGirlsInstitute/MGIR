@@ -1778,3 +1778,53 @@ img {
         gap: 22px;
       }
     }
+
+/* =========================================
+   HOMEPAGE — FEATURED LEADERSHIP CARD
+========================================= */
+
+.home-leader-featured {
+  border-top: 3px solid #8B7540;
+  background: linear-gradient(145deg, #fffefa, #ffffff);
+}
+
+.home-leader-featured .home-leader-avatar {
+  background: linear-gradient(145deg, #172F62, #0B1F4B);
+  border: 3px solid #e8dfcc;
+}
+
+.home-leader-featured h3 {
+  color: #0B1F4B;
+}
+
+.home-leader-featured > span {
+  color: #92733d;
+  font-weight: 700;
+}
+
+.home-leader-qualifications {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  margin-top: 13px;
+}
+
+.home-leader-qualifications small {
+  display: inline-block;
+  padding: 6px 10px;
+  background: #f1eee5;
+  border: 1px solid #e5dece;
+  border-radius: 3px;
+  color: #66532f;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .home-leader-qualifications {
+    gap: 5px;
+  }
+}
